@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Maulana Muhammad</title>
+    <meta name="description" content="Galeri proyek dengan kategori dan filter interaktif JavaScript.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+    <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+    <header class="site-header">
+        <div class="container-fluid editorial-shell px-3 px-md-4 px-xl-5">
+            <div class="site-nav-bar d-flex align-items-center justify-content-between">
+                <a href="index.html" class="brand-mark">
+                    <span class="brand-dot" aria-hidden="true"></span>
+                    <span>MAULL</span>
+                </a>
+
+                <nav class="d-none d-lg-flex align-items-center gap-1" aria-label="Navigasi utama">
+                    <a href="index.html" class="nav-link-editorial">Home</a>
+                    <a href="about.html" class="nav-link-editorial">About</a>
+                    <a href="projects.html" class="nav-link-editorial" aria-current="page">Projects</a>
+                    <a href="contact.html" class="nav-link-editorial">Contact</a>
+                </nav>
+
+                <button type="button" class="menu-toggle-btn d-lg-none" data-bs-toggle="offcanvas"
+                    data-bs-target="#mobileNavDrawer" aria-controls="mobileNavDrawer" aria-label="Buka menu navigasi">
+                    MENU
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="offcanvas offcanvas-end editorial-offcanvas" tabindex="-1" id="mobileNavDrawer"
+        aria-labelledby="mobileNavDrawerLabel">
+        <div class="offcanvas-header hairline-bottom px-4 py-3">
+            <p class="mono-meta mb-0 text-white" id="mobileNavDrawerLabel">NAVIGASI</p>
+            <button type="button" class="menu-toggle-btn" data-bs-dismiss="offcanvas" aria-label="Tutup menu navigasi">
+                TUTUP
+            </button>
+        </div>
+        <div class="offcanvas-body px-4 py-4">
+            <nav class="d-flex flex-column" aria-label="Navigasi seluler">
+                <a href="index.html" class="nav-link-editorial">
+                    <span>Home</span>
+                    <span class="mono-meta" aria-hidden="true">01</span>
+                </a>
+                <a href="about.html" class="nav-link-editorial">
+                    <span>About</span>
+                    <span class="mono-meta" aria-hidden="true">02</span>
+                </a>
+                <a href="projects.html" class="nav-link-editorial" aria-current="page">
+                    <span>Projects</span>
+                    <span class="mono-meta" aria-hidden="true">03</span>
+                </a>
+                <a href="contact.html" class="nav-link-editorial">
+                    <span>Contact</span>
+                    <span class="mono-meta" aria-hidden="true">04</span>
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <main id="main-content" tabindex="-1">
+        <section class="py-4 py-md-5 hairline-bottom" aria-labelledby="projects-title">
+            <div class="container-fluid editorial-shell px-3 px-md-4 px-xl-5">
+                <div class="row g-3 align-items-end">
+                    <div class="col-12 col-lg-7">
+                        <p class="mono-meta mb-2"><span class="accent-marker">03</span> / GALERI KARYA</p>
+                        <h1 id="projects-title" class="page-display-title">PROJECTS</h1>
+                    </div>
+                    <div class="col-12 col-lg-5 text-lg-end">
+                        <p class="text-editorial-muted mb-1">
+                            Kumpulan proyek web dan eksplorasi antarmuka dari aset yang tersedia.
+                        </p>
+                        <p id="project-count-status" class="mono-meta mb-0" aria-live="polite">
+                            Menampilkan 3 entri proyek.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4 hairline-bottom" aria-label="Filter kategori proyek">
+            <div class="container-fluid editorial-shell px-3 px-md-4 px-xl-5">
+                <div id="project-filter-bar" class="d-flex flex-wrap gap-2" role="group"
+                    aria-label="Pilih kategori proyek">
+                    <button type="button" class="btn-filter" data-filter="all" aria-pressed="true">Semua</button>
+                    <button type="button" class="btn-filter" data-filter="web" aria-pressed="false">Web
+                        Development</button>
+                    <button type="button" class="btn-filter" data-filter="uiux" aria-pressed="false">UI/UX
+                        Design</button>
+                    <button type="button" class="btn-filter" data-filter="frontend"
+                        aria-pressed="false">Frontend</button>
+                    <button type="button" class="btn-filter" data-filter="experiment"
+                        aria-pressed="false">Eksperimen</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-space" aria-label="Daftar proyek">
+            <div class="container-fluid editorial-shell px-3 px-md-4 px-xl-5">
+                <div id="projects-grid" class="row g-4">
+                    <div id="project-01" class="col-12 reveal-on-scroll" data-category="web">
+                        <article class="project-entry">
+                            <div class="row g-0 align-items-stretch">
+                                <div class="col-12 col-lg-7 hairline-lg-end d-flex align-items-center bg-black">
+                                    <div class="project-thumb-wrap w-100 border-bottom-0">
+                                        <img src="assets/images/project1.png" width="1893" height="943" loading="lazy"
+                                            class="project-thumb-img"
+                                            alt="Tampilan halaman utama website DRM.SHOP dengan tema kontras tinggi kuning dan hitam">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-5 p-4 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <div
+                                            class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                                            <span class="project-category-tag">Web Development</span>
+                                            <span class="mono-meta">01 / PROYEK WEB</span>
+                                        </div>
+                                        <h2 class="item-heading mb-2">DRM.SHOP: Toko Streetwear Brutalist</h2>
+                                        <p class="text-editorial-muted mb-4">
+                                            Website etalase pakaian kontras tinggi dengan navigasi kategori (New
+                                            Arrivals, Tops, Outerwear, Bottoms, Accessories), ikon keranjang, dan
+                                            marquee teks di bagian bawah hero.
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-3 hairline-top">
+                                        <span class="mono-meta">HTML5 / CSS3 / Layout Brutalist</span>
+                                        <button type="button" class="btn-editorial-primary" data-project-detail
+                                            data-title="DRM.SHOP: Toko Streetwear Brutalist" data-year="PROYEK 01"
+                                            data-role="Web Development"
+                                            data-stack="HTML5, CSS3, Grid Brutalist, Tipografi Kontras Tinggi"
+                                            data-desc="Halaman depan toko online streetwear DRM.SHOP dengan blok kuning kontras tinggi, garis batas hitam tebal, tombol aksi belanja, serta navigasi kategori produk dan keranjang."
+                                            data-note="Tautan repositori dan demo langsung belum ditautkan (tambahkan URL proyek nyata Anda jika tersedia)."
+                                            data-image="assets/images/project1.png"
+                                            data-image-alt="Tampilan halaman utama website DRM.SHOP"
+                                            data-img-width="1893" data-img-height="943">
+                                            Detail Proyek
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div id="project-02" class="col-12 col-md-6 reveal-on-scroll" data-category="uiux">
+                        <article class="project-entry">
+                            <div class="project-thumb-wrap">
+                                <img src="assets/images/project2.png" width="1600" height="720" loading="lazy"
+                                    class="project-thumb-img"
+                                    alt="Tampilan beranda portal akademik GRUNGECLASS bertema dark editorial">
+                            </div>
+                            <div class="p-4 d-flex flex-column justify-content-between flex-grow-1">
+                                <div>
+                                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                                        <span class="project-category-tag">UI/UX Design</span>
+                                        <span class="mono-meta">02 / PORTAL AKADEMIK</span>
+                                    </div>
+                                    <h2 class="item-heading mb-2">GRUNGECLASS: Manajemen Tugas Mahasiswa</h2>
+                                    <p class="text-editorial-muted mb-4">
+                                        Antarmuka portal tugas kuliah bergaya dark brutalist editorial dengan menu
+                                        Beranda, Daftar Tugas, Materi Kuliah, Arsip Pengumpulan, dan mode tampilan
+                                        mahasiswa.
+                                    </p>
+                                </div>
+                                <div
+                                    class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-3 hairline-top">
+                                    <span class="mono-meta">UI/UX / Dark Editorial / Web App</span>
+                                    <button type="button" class="btn-editorial-outline" data-project-detail
+                                        data-title="GRUNGECLASS: Manajemen Tugas Mahasiswa" data-year="PROYEK 02"
+                                        data-role="UI/UX Design"
+                                        data-stack="Dark Editorial UI, Tipografi Condensed, Navigasi Akademik"
+                                        data-desc="Portal akademik GRUNGECLASS yang dirancang untuk melacak, mengelola, dan mengumpulkan tugas kuliah dengan hierarki tipografi besar serta navigasi terstruktur."
+                                        data-note="Tautan repositori dan demo langsung belum ditautkan (tambahkan URL proyek nyata Anda jika tersedia)."
+                                        data-image="assets/images/project2.png"
+                                        data-image-alt="Tampilan beranda portal akademik GRUNGECLASS"
+                                        data-img-width="1600" data-img-height="720">
+                                        Detail Proyek
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div id="project-03" class="col-12 col-md-6 reveal-on-scroll" data-category="frontend">
+                        <article class="project-entry">
+                            <div class="project-thumb-wrap">
+                                <img src="assets/images/project3.png" width="1914" height="861" loading="lazy"
+                                    class="project-thumb-img"
+                                    alt="Tampilan aplikasi web Jadwal Kegiatan dengan input hari, jam, dan daftar aktivitas">
+                            </div>
+                            <div class="p-4 d-flex flex-column justify-content-between flex-grow-1">
+                                <div>
+                                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                                        <span class="project-category-tag">Frontend</span>
+                                        <span class="mono-meta">03 / APLIKASI DOM JS</span>
+                                    </div>
+                                    <h2 class="item-heading mb-2">Jadwal Kegiatan: Pengelola Aktivitas Harian</h2>
+                                    <p class="text-editorial-muted mb-4">
+                                        Aplikasi web interaktif untuk menambahkan kegiatan berdasarkan pilihan hari dan
+                                        jam, dilengkapi pengelompokan kartu per hari dan tombol hapus aktivitas.
+                                    </p>
+                                </div>
+                                <div
+                                    class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-3 hairline-top">
+                                    <span class="mono-meta">HTML5 / CSS3 / JavaScript Vanilla</span>
+                                    <button type="button" class="btn-editorial-outline" data-project-detail
+                                        data-title="Jadwal Kegiatan: Pengelola Aktivitas Harian" data-year="PROYEK 03"
+                                        data-role="Frontend"
+                                        data-stack="HTML5, CSS3, JavaScript Vanilla (DOM Manipulation)"
+                                        data-desc="Aplikasi web Jadwal Kegiatan dengan formulir pemilihan hari, kolom jam, kolom nama kegiatan, serta daftar jadwal per hari yang dapat ditambah dan dihapus secara dinamis."
+                                        data-note="Tautan repositori dan demo langsung belum ditautkan (tambahkan URL proyek nyata Anda jika tersedia)."
+                                        data-image="assets/images/project3.png"
+                                        data-image-alt="Tampilan aplikasi web Jadwal Kegiatan" data-img-width="1914"
+                                        data-img-height="861">
+                                        Detail Proyek
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="projects-empty-state" class="hairline-box p-4 p-md-5 mt-4" hidden>
+                    <p class="mono-meta mb-2 accent-marker">KOSONG / BELUM ADA PROYEK</p>
+                    <h2 class="item-heading mb-2">Belum ada proyek pada kategori ini.</h2>
+                    <p class="text-editorial-muted mb-4">
+                        Kategori yang dipilih saat ini belum memiliki entri proyek. Kembalikan filter ke semua proyek
+                        untuk melihat daftar lengkap.
+                    </p>
+                    <button type="button" id="reset-filter-btn" class="btn-editorial-primary">
+                        Tampilkan Semua Proyek
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade editorial-modal" id="projectDetailModal" tabindex="-1" aria-labelledby="modal-project-title"
+        aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header p-4">
+                    <div>
+                        <p id="modal-project-meta" class="mono-meta mb-1 accent-marker"></p>
+                        <h2 id="modal-project-title" class="item-heading"></h2>
+                    </div>
+                    <button type="button" class="menu-toggle-btn" data-bs-dismiss="modal"
+                        aria-label="Tutup detail proyek">
+                        TUTUP
+                    </button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="modal-thumb-wrap mb-4">
+                        <img id="modal-project-image" src="assets/images/project1.png" width="1893" height="943"
+                            class="modal-thumb-img" alt="Pratinjau proyek">
+                    </div>
+                    <p id="modal-project-desc" class="editorial-lead mb-3"></p>
+                    <div class="hairline-top pt-3 mb-3">
+                        <span class="mono-meta d-block mb-1">TEKNOLOGI &amp; ALAT</span>
+                        <p id="modal-project-stack" class="mb-0"></p>
+                    </div>
+                    <p id="modal-project-note" class="mono-meta mb-0"></p>
+                </div>
+                <div class="modal-footer p-4">
+                    <button type="button" class="btn-editorial-outline" data-bs-dismiss="modal">Kembali ke
+                        Galeri</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="hairline-top py-4">
+        <div class="container-fluid editorial-shell px-3 px-md-4 px-xl-5">
+            <div class="row g-3 align-items-center">
+                <div class="col-12 col-md-6">
+                    <p class="mono-meta mb-0">Maulana Muhammad / PERSONAL PORTFOLIO / 2026</p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <nav class="d-flex flex-wrap justify-content-md-end gap-3" aria-label="Navigasi footer">
+                        <a href="index.html" class="mono-meta text-decoration-none">Home</a>
+                        <a href="about.html" class="mono-meta text-decoration-none">About</a>
+                        <a href="projects.html" class="mono-meta text-decoration-none text-white">Projects</a>
+                        <a href="contact.html" class="mono-meta text-decoration-none">Contact</a>
+                        <a href="#top" class="mono-meta text-decoration-none accent-marker">Ke Atas</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
